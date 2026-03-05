@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="main-cont">
+        <h1 class="main-cont-title">Weather Today</h1>
+        <img src="./assets/cloud-main-icon.png" alt="">
+        <div class="input-btn-wrapper">
+            <input type="text" class="main-cont-main-input" placeholder="Input your city here...">
+            <button type="button" class="main-cont-main-button">Search</button>
+        </div>
+    </div>
+    <div class="info-cont">
+        <h1 class="info-cont-show-title"></h1>
+        <div class="info-info" style="display: flex; flex-direction: column; gap: 10px;">
+            <div class="degree-cont">
+                <span>C°: </span>
+                <span class="degree"></span>
+            </div>
+            <div>
+                <span>Humidity: </span>
+                <span class="humidity"></span>
+            </div>
+            <div>
+                <span>Wind kph: </span>
+                <span class="wind-kph"></span>
+            </div>
+        </div>
+    </div>
+    <p class="error-log"></p>
+    <!-- <input type="text">
+    <br>
+    <span>Country: </span>
+    <span class="country"></span>
+    <br>
+    <span>City: </span>
+    <span class="city"></span>
+    <br>
+    <span>C°: </span>
+    <span class="degree"></span>
+    <br>
+    <br>
+    <span class="error-log"></span> -->
+    <script src="./App.js"></script>
+</body>    
+</html>
